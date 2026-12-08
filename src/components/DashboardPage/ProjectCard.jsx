@@ -15,9 +15,8 @@ function ProjectCard({ status, title, content }) {
 
 ProjectCard.propTypes = {
   status: PropTypes.string.isRequired,
-  icon: PropTypes.elementType.isRequired,
   title: PropTypes.string.isRequired,
-  content: PropTypes.string.isRequired,
+  content: PropTypes.number.isRequired,
 };
 
 export default ProjectCard;

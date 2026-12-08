@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import PropTypes from 'prop-types';
 import { formatLabel } from '../../util/util.js';
 
 function DeleteProjectModal({ project, onClose, onConfirm }) {
@@ -71,5 +72,11 @@ function DeleteProjectModal({ project, onClose, onConfirm }) {
     </div>
   );
 }
+
+DeleteProjectModal.propTypes = {
+  project: PropTypes.array.isRequired,
+  onClose: PropTypes.func.isRequired,
+  onConfirm: PropTypes.func.isRequired
+};
 
 export default DeleteProjectModal;

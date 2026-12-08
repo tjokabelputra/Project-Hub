@@ -1,5 +1,5 @@
-
 import React, { useRef, useState } from 'react';
+import PropTypes from 'prop-types';
 import ProjectInputHeaderComponent from '../ProjectInputHeaderComponent.jsx';
 import PageIndicatorComponent from '../PageIndicatorComponent.jsx';
 import DocumentListComponent from '../DocumentListComponent.jsx';
@@ -189,5 +189,17 @@ function ProjectStagesComponent({ onBackPressed, pageIndex, stagesHistory, setSt
     </div>
   );
 }
+
+ProjectStagesComponent.propTypes = {
+  onBackPressed: PropTypes.func.isRequired,
+  pageIndex: PropTypes.number.isRequired,
+  stagesHistory: PropTypes.array.isRequired,
+  setStagesHistory: PropTypes.func.isRequired,
+  supportingDocuments: PropTypes.array.isRequired,
+  setSupportingDocuments: PropTypes.func.isRequired,
+  onDownloadDocument: PropTypes.func.isRequired,
+  onPreviousPage: PropTypes.func.isRequired,
+  onNextPage: PropTypes.func.isRequired
+};
 
 export default ProjectStagesComponent;

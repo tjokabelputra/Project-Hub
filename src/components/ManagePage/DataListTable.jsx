@@ -37,4 +37,14 @@ function DataListPage({ pms, bps, units, users, filterIndex, onRoleSelected, onU
   }
 }
 
+DataListPage.propTypes = {
+  pms: PropTypes.array.isRequired,
+  bps: PropTypes.array.isRequired,
+  units: PropTypes.array.isRequired,
+  users: PropTypes.array.isRequired,
+  filterIndex: PropTypes.number.isRequired,
+  onRoleSelected: PropTypes.func.isRequired,
+  onUnitSelected: PropTypes.func.isRequired
+};
+
 export default DataListPage;

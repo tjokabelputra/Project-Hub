@@ -1,4 +1,5 @@
 import React from 'react';
+import PropTypes from 'prop-types';
 import ReactMarkdown from 'react-markdown';
 import remarkBreaks from 'remark-breaks';
 import { FaWhatsapp } from 'react-icons/fa';
@@ -63,5 +64,10 @@ function MessagePreviewComponent({ message, onGetMessage }) {
     </div>
   );
 }
+
+MessagePreviewComponent.propTypes = {
+  message: PropTypes.string.isRequired,
+  onGetMessage: PropTypes.func.isRequired
+};
 
 export default MessagePreviewComponent;

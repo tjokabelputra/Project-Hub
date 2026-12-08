@@ -61,7 +61,7 @@ function PaginationComponent({ type, filteredDataLength, tableSize, startIndex, 
 }
 
 PaginationComponent.propTypes = {
-  type: PropTypes.string.require,
+  type: PropTypes.string.isRequired,
   filteredDataLength: PropTypes.number.isRequired,
   tableSize: PropTypes.number.isRequired,
   startIndex: PropTypes.number.isRequired,

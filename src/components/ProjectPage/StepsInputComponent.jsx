@@ -1,4 +1,5 @@
 import React from 'react';
+import PropTypes from 'prop-types';
 import GeneralInputComponent from '../input/GeneralInputComponent.jsx';
 
 function StepsInputComponent({ steps, planDate, onPlanDateChange, realDate, onRealDateChange, note, onNoteChange }) {
@@ -31,5 +32,15 @@ function StepsInputComponent({ steps, planDate, onPlanDateChange, realDate, onRe
     </div>
   );
 }
+
+StepsInputComponent.propTypes = {
+  steps: PropTypes.string.isRequired,
+  planDate: PropTypes.string.isRequired,
+  onPlanDateChange: PropTypes.func.isRequired,
+  realDate: PropTypes.string.isRequired,
+  onRealDateChange: PropTypes.func.isRequired,
+  note: PropTypes.string.isRequired,
+  onNoteChange: PropTypes.func.isRequired
+};
 
 export default StepsInputComponent;

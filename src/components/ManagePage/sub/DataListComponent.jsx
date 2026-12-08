@@ -54,6 +54,7 @@ DataListComponent.propTypes = {
   bps: PropTypes.array.isRequired,
   units: PropTypes.array.isRequired,
   users: PropTypes.array.isRequired,
+  onAddData: PropTypes.func.isRequired,
   onRoleSelected: PropTypes.func.isRequired,
   onUnitSelected: PropTypes.func.isRequired
 };

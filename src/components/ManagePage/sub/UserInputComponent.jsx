@@ -99,13 +99,18 @@ function UserInputComponent({ onBackPressed, name, onNameChange, email, onEmailC
 }
 
 UserInputComponent.propTypes = {
-    onBackPressed: PropTypes.func.isRequired,
-    name: PropTypes.string.isRequired,
-    onNameChange: PropTypes.func.isRequired,
-    email: PropTypes.string.isRequired,
-    onEmailChange: PropTypes.func.isRequired,
-    role: PropTypes.string.isRequired,
-    onRoleChange: PropTypes.func.isRequired,
-}
+  onBackPressed: PropTypes.func.isRequired,
+  name: PropTypes.string.isRequired,
+  onNameChange: PropTypes.func.isRequired,
+  email: PropTypes.string.isRequired,
+  onEmailChange: PropTypes.func.isRequired,
+  role: PropTypes.string.isRequired,
+  onRoleChange: PropTypes.func.isRequired,
+    pmId: PropTypes.string.isRequired,
+    onPmIdChange: PropTypes.func.isRequired,
+    bpId: PropTypes.string.isRequired,
+    onBpIdChange: PropTypes.func.isRequired,
+    onAddUser: PropTypes.func.isRequired
+};
 
 export default UserInputComponent;

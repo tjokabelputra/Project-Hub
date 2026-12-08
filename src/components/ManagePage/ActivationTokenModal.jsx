@@ -11,7 +11,7 @@ function ActivationTokenModal({ token, isOpen, onClose }) {
       alert('Activation token berhasil disalin!');
     }
     catch (error) {
-      alert('Gagal menyalin activation token.');
+      alert(`Gagal menyalin activation token: ${error}`);
     }
   };
   return (

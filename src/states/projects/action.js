@@ -88,6 +88,3 @@ export {
   asyncFilterProject,
   asyncEditProject,
 };
-
-export class asyncAddProject {
-}

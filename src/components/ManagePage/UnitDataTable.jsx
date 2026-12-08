@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import PropTypes from 'prop-types';
 import { FaPencil } from 'react-icons/fa6';
 import PaginationComponent from '../PaginationComponent.jsx';
 
@@ -10,7 +11,11 @@ function UnitDataTable({ data, onUnitSelected }) {
   const endIndex = startIndex + tableSize;
 
   useEffect(() => {
-    setCurrentPage(1);
+    const resetIndex = () => {
+      setCurrentPage(1);
+    };
+
+    resetIndex();
   }, [data]);
 
   return (
@@ -64,5 +69,10 @@ function UnitDataTable({ data, onUnitSelected }) {
     </div>
   );
 }
+
+UnitDataTable.propTypes = {
+  data: PropTypes.array.isRequired,
+  onUnitSelected: PropTypes.func.isRequired
+};
 
 export default UnitDataTable;

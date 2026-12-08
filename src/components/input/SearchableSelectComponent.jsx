@@ -101,11 +101,10 @@ SearchableSelectComponent.propTypes = {
   label: PropTypes.string,
   placeholder: PropTypes.string.isRequired,
   options: PropTypes.array.isRequired,
-  optionId: PropTypes.string,
+  optionsId: PropTypes.string,
   optionsValue: PropTypes.string,
-  value: PropTypes.string.isRequired,
+  value: PropTypes.string,
   onValueChange: PropTypes.func.isRequired,
-  minInput: PropTypes.number,
   disabled: PropTypes.bool,
 };
 

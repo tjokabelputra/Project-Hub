@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from 'react';
 import PropTypes from 'prop-types';
-import { FaFolder, FaRegClock, FaCheck, FaRegPauseCircle } from 'react-icons/fa';
 import ProjectCard from '../components/DashboardPage/ProjectCard.jsx';
 import ProjectStatusChart from '../components/DashboardPage/ProjectStatusChart.jsx';
 import ProjectStepChart from '../components/DashboardPage/ProjectStepChart.jsx';
@@ -9,7 +8,6 @@ import { useDispatch, useSelector } from 'react-redux';
 import { asyncGenerateInsight, asyncGetLatestInsight } from '../states/insight/action.js';
 import InsightComponent from '../components/DashboardPage/InsightComponent.jsx';
 import { asyncGetDashboard } from '../states/dashboard/action.js';
-import { MdOutlinePending } from 'react-icons/md';
 import ProjectSearchComponent from '../components/DashboardPage/ProjectSearchComponent.jsx';
 import { asyncGetPms } from '../states/pms/action.js';
 import { asyncGetBps } from '../states/bps/action.js';

@@ -1,5 +1,5 @@
-
 import React, { useEffect, useState } from 'react';
+import PropTypes from 'prop-types';
 import { FaSyncAlt } from 'react-icons/fa';
 import PaginationComponent from '../PaginationComponent.jsx';
 import ActivationTokenModal from './ActivationTokenModal.jsx';
@@ -17,7 +17,11 @@ function UserDataTable({ data = [] }) {
   const endIndex = startIndex + tableSize;
 
   useEffect(() => {
-    setCurrentPage(1);
+    const resetIndex = () => {
+      setCurrentPage(1);
+    };
+
+    resetIndex();
   }, [data]);
 
   const getRoleLabel = (role) => {
@@ -144,5 +148,9 @@ function UserDataTable({ data = [] }) {
     </div>
   );
 }
+
+UserDataTable.propTypes = {
+  data: PropTypes.array
+};
 
 export default UserDataTable;

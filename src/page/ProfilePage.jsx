@@ -1,4 +1,5 @@
 import React from 'react';
+import PropTypes from 'prop-types';
 import { FaIdCardAlt } from 'react-icons/fa';
 import { useDispatch } from 'react-redux';
 import { asyncUnsetAuthUser } from '../states/authUser/action.js';
@@ -144,5 +145,9 @@ function ProfilePage({ user }) {
     </section>
   );
 }
+
+ProfilePage.propTypes = {
+  user: PropTypes.object.isRequired
+};
 
 export default ProfilePage;

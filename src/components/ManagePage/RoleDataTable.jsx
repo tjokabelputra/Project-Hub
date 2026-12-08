@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import PropTypes from 'prop-types';
 import { FaPencil } from 'react-icons/fa6';
 import PaginationComponent from '../PaginationComponent.jsx';
 
@@ -10,7 +11,11 @@ function RoleDataTable({ data, role, onRoleSelected }) {
   const endIndex = startIndex + tableSize;
 
   useEffect(() => {
-    setCurrentPage(1);
+    const resetIndex = () => {
+      setCurrentPage(1);
+    };
+
+    resetIndex();
   }, [data]);
 
   const paginationType = role === 'Project Manager'
@@ -71,5 +76,11 @@ function RoleDataTable({ data, role, onRoleSelected }) {
     </div>
   );
 }
+
+RoleDataTable.propTypes = {
+  data: PropTypes.array.isRequired,
+  role: PropTypes.string.isRequired,
+  onRoleSelected: PropTypes.func.isRequired
+};
 
 export default RoleDataTable;

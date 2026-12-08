@@ -51,6 +51,7 @@ ProjectReviewComponent.propTypes = {
   isEdit: PropTypes.bool.isRequired,
   onAddProject: PropTypes.func.isRequired,
   onSubmitEdit: PropTypes.func.isRequired,
+  onDownloadDocument: PropTypes.func.isRequired
 };
 
 export default ProjectReviewComponent;

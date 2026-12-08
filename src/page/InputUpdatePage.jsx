@@ -207,8 +207,7 @@ function InputUpdatePage() {
             onAddItem={onAddItem}
             onRemoveItem={onRemoveItem}
             onResetInput={onResetInput}
-            onCreateUpdate={onCreateUpdate}
-            isPreview={false} />
+            onCreateUpdate={onCreateUpdate}/>
           <MessagePreviewComponent
             message={message}
             onGetMessage={onGetMessage} />

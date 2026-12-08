@@ -21,6 +21,7 @@ function asyncPreloadProcess() {
       dispatch(setAuthUserActionCreator(authUser));
     }
     catch (error) {
+      alert(error);
       dispatch(setAuthUserActionCreator(null));
     }
     finally {

@@ -1,4 +1,5 @@
 import React from 'react';
+import PropTypes from 'prop-types';
 import { formatDateTime, formatLabel } from '../../util/util.js';
 
 function UpdateListTable({ updates }) {
@@ -38,5 +39,9 @@ function UpdateListTable({ updates }) {
     </div>
   );
 }
+
+UpdateListTable.propTypes = {
+  updates: PropTypes.array.isRequired
+};
 
 export default UpdateListTable;

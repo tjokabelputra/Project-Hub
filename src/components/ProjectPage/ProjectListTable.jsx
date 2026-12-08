@@ -19,7 +19,6 @@ function ProjectListTable({ projects, pagination, onPageChange, onDeleteProject,
   const currentPage = pagination?.page || 1;
   const tableSize = pagination?.limit || 10;
   const totalProjects = pagination?.total || 0;
-  const totalPages = pagination?.totalPages || 1;
 
   const startIndex = totalProjects === 0
     ? 0
@@ -106,7 +105,6 @@ function ProjectListTable({ projects, pagination, onPageChange, onDeleteProject,
         startIndex={startIndex}
         endIndex={endIndex}
         currentPage={currentPage}
-        pageCount={totalPages}
         setCurrentPage={onPageChange}
       />
       { displayDetail && (

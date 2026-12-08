@@ -1,7 +1,8 @@
 import React from 'react';
+import PropTypes from 'prop-types';
 import GeneralInputComponent from '../input/GeneralInputComponent.jsx';
 import SearchableSelectComponent from '../input/SearchableSelectComponent.jsx';
-import {formatDate, formatLabel} from '../../util/util.js';
+import { formatDate, formatLabel } from '../../util/util.js';
 
 function InputUpdateItemComponent({ item, index, projects, onChange, onRemove, canRemove }) {
   const handleChange = (field, value) => {
@@ -93,5 +94,14 @@ function InputUpdateItemComponent({ item, index, projects, onChange, onRemove, c
     </div>
   );
 }
+
+InputUpdateItemComponent.propTypes = {
+  item: PropTypes.object.isRequired,
+  index: PropTypes.number.isRequired,
+  projects: PropTypes.array.isRequired,
+  onChange: PropTypes.func.isRequired,
+  onRemove: PropTypes.func.isRequired,
+  canRemove: PropTypes.bool.isRequired
+};
 
 export default InputUpdateItemComponent;

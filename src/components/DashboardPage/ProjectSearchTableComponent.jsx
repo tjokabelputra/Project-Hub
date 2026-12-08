@@ -18,14 +18,6 @@ function ProjectSearchTableComponent({ projects, pagination, onPageChange }) {
     totalProjects
   );
 
-  const getLatestStage = (stages = []) => {
-    return stages
-      .filter((stage) => stage.tanggalRencana)
-      .sort(
-        (a, b) => new Date(b.tanggalRencana) - new Date(a.tanggalRencana)
-      )[0];
-  };
-
   return (
     <div className="project-search-table-layout">
       <table className="project-search-table">

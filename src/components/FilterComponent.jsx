@@ -24,7 +24,10 @@ function FilterComponent({ filters, filterIndex, setFilterIndex }) {
 }
 
 FilterComponent.propTypes = {
-  filters: PropTypes.object.isRequired,
+  filters: PropTypes.arrayOf(PropTypes.shape({
+    label: PropTypes.string,
+    count: PropTypes.number
+  })).isRequired,
   filterIndex: PropTypes.number.isRequired,
   setFilterIndex: PropTypes.func.isRequired
 };

@@ -28,7 +28,7 @@ function PriorityProjectCard({ priorities = [] }) {
 }
 
 PriorityProjectCard.propTypes = {
-  projects: PropTypes.array.isRequired
+  priorities: PropTypes.array
 };
 
 export default PriorityProjectCard;
