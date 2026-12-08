@@ -1,4 +1,4 @@
-import updateApi from "../../util/updateApi.js";
+import updateApi from '../../util/updateApi.js';
 
 const ActionType = {
   RECEIVE_UPDATES: 'RECEIVE_UPDATES',

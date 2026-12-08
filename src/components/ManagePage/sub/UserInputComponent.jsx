@@ -106,11 +106,11 @@ UserInputComponent.propTypes = {
   onEmailChange: PropTypes.func.isRequired,
   role: PropTypes.string.isRequired,
   onRoleChange: PropTypes.func.isRequired,
-    pmId: PropTypes.string.isRequired,
-    onPmIdChange: PropTypes.func.isRequired,
-    bpId: PropTypes.string.isRequired,
-    onBpIdChange: PropTypes.func.isRequired,
-    onAddUser: PropTypes.func.isRequired
+  pmId: PropTypes.string.isRequired,
+  onPmIdChange: PropTypes.func.isRequired,
+  bpId: PropTypes.string.isRequired,
+  onBpIdChange: PropTypes.func.isRequired,
+  onAddUser: PropTypes.func.isRequired
 };
 
 export default UserInputComponent;

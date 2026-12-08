@@ -122,7 +122,6 @@ function DashboardPage() {
       await dispatch(asyncGenerateInsight());
     }
     catch (error) {
-      console.error(error);
       alert(error.message || 'Gagal membuat. Silakan coba lagi.');
     }
     finally {

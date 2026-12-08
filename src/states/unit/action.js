@@ -1,4 +1,3 @@
-import api from '../../util/api.js';
 import masterApi from '../../util/masterApi.js';
 
 const ActionType = {

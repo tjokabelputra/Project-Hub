@@ -279,9 +279,9 @@ function ProjectPage() {
       link.remove();
 
       window.URL.revokeObjectURL(downloadUrl);
-    } catch (error) {
-      console.error('Failed to download document:', error);
-      alert(error.message);
+    }
+    catch (error) {
+      alert(`Failed to download document: ${error.message}`);
     }
   };
 
