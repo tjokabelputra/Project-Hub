@@ -1,7 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import { FaArrowLeft, FaArrowRight } from 'react-icons/fa';
-import GeneralInputComponent from '../../input/GeneralInputComponent.jsx';
+import GeneralInputComponent from '../../Input/GeneralInputComponent.jsx';
 
 function UnitInputComponent({ isEdit, onBackPressed, name, onNameChange, onAddUnit, onEditUnit }) {
   const isFormValid = name.trim() !== '';

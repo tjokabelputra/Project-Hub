@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import PropTypes from 'prop-types';
 import { FaEye, FaTrash } from 'react-icons/fa';
 import { FaPencil } from 'react-icons/fa6';
-import ProjectDetailModal from './ProjectDetailModal.jsx';
+import ProjectDetailModal from './DetailModal/ProjectDetailModal.jsx';
 import { formatStatus } from '../../util/util.js';
 import PaginationComponent from '../PaginationComponent.jsx';
 import DeleteProjectModal from './DeleteProjectModal.jsx';

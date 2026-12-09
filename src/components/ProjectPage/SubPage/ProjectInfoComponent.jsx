@@ -1,10 +1,10 @@
 import React, { useEffect } from 'react';
 import PropTypes from 'prop-types';
 import ProjectInputHeaderComponent from '../ProjectInputHeaderComponent.jsx';
-import PageIndicatorComponent from '../PageIndicatorComponent.jsx';
-import GeneralInputComponent from '../../input/GeneralInputComponent.jsx';
-import DropdownInputComponent from '../../input/DropdownInputComponent.jsx';
-import SearchableSelectComponent from '../../input/SearchableSelectComponent.jsx';
+import SubPageIndicatorComponent from '../SubPageIndicatorComponent.jsx';
+import GeneralInputComponent from '../../Input/GeneralInputComponent.jsx';
+import DropdownInputComponent from '../../Input/DropdownInputComponent.jsx';
+import SearchableSelectComponent from '../../Input/SearchableSelectComponent.jsx';
 import { useDispatch, useSelector } from 'react-redux';
 import PageFooterComponent from '../PageFooterComponent.jsx';
 import { asyncGetEnums } from '../../../states/enums/action.js';
@@ -55,7 +55,7 @@ function ProjectInfoComponent({ pageIndex, type, onBackPressed, projectInfo, onP
     <div className="project-input-layout__first">
       <ProjectInputHeaderComponent onBackPressed={onBackPressed} isEdit={isEdit} />
       <div className="project-info__main">
-        <PageIndicatorComponent currentPage={pageIndex} />
+        <SubPageIndicatorComponent currentPage={pageIndex} />
         <div className="project-info__input-layout">
           <div>
             <p className="project-info__title">Informasi Project</p>

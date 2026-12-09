@@ -4,7 +4,7 @@ import { FaIdCardAlt } from 'react-icons/fa';
 import { useDispatch } from 'react-redux';
 import { asyncUnsetAuthUser } from '../states/authUser/action.js';
 import { FiLock } from 'react-icons/fi';
-import GeneralInputComponent from '../components/input/GeneralInputComponent.jsx';
+import GeneralInputComponent from '../components/Input/GeneralInputComponent.jsx';
 import useInput from '../hooks/useInput.js';
 import userApi from '../util/api/userApi.js';
 

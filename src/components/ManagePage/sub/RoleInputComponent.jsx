@@ -2,8 +2,8 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import { FaArrowLeft, FaArrowRight } from 'react-icons/fa';
-import DropdownInputComponent from '../../input/DropdownInputComponent.jsx';
-import GeneralInputComponent from '../../input/GeneralInputComponent.jsx';
+import DropdownInputComponent from '../../Input/DropdownInputComponent.jsx';
+import GeneralInputComponent from '../../Input/GeneralInputComponent.jsx';
 
 function RoleInputComponent({ isEdit, onBackPressed, type, onTypeChange, name, onNameChange, onAddRole, onEditRole }) {
   const isFormValid = type.trim() !== '' && name.trim() !== '';

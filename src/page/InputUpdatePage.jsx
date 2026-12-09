@@ -5,7 +5,7 @@ import UpdateListTable from '../components/UpdatePage/UpdateListTable.jsx';
 import MessagePreviewComponent from '../components/UpdatePage/MessagePreviewComponent.jsx';
 import { asyncGetUpdates } from '../states/updates/action.js';
 import updateApi from '../util/api/updateApi.js';
-import SearchableSelectComponent from '../components/input/SearchableSelectComponent.jsx';
+import SearchableSelectComponent from '../components/Input/SearchableSelectComponent.jsx';
 import projectApi from '../util/api/projectApi.js';
 
 function getTodayDate() {

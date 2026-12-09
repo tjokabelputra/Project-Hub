@@ -1,6 +1,6 @@
 import React from 'react';
 import { FaFolder } from 'react-icons/fa';
-import GeneralInputComponent from '../components/input/GeneralInputComponent.jsx';
+import GeneralInputComponent from '../components/Input/GeneralInputComponent.jsx';
 import useInput from '../hooks/useInput.js';
 import { useDispatch } from 'react-redux';
 import { Link, useNavigate } from 'react-router';

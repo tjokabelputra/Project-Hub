@@ -1,7 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import ProjectInputHeaderComponent from '../ProjectInputHeaderComponent.jsx';
-import PageIndicatorComponent from '../PageIndicatorComponent.jsx';
+import SubPageIndicatorComponent from '../SubPageIndicatorComponent.jsx';
 import ProjectInformationComponent from '../ProjectInformationComponent.jsx';
 import ProjectStagesTable from '../ProjectStagesTable.jsx';
 import DocumentListComponent from '../DocumentListComponent.jsx';
@@ -12,7 +12,7 @@ function ProjectReviewComponent({ onBackPressed, onPreviousPage, pageIndex, newP
     <div className="project-input-layout__second">
       <ProjectInputHeaderComponent onBackPressed={onBackPressed} />
       <div className="project-review__main">
-        <PageIndicatorComponent currentPage={pageIndex} />
+        <SubPageIndicatorComponent currentPage={pageIndex} />
         <div className="project-review__review-layout">
           <div className="project-review__review-section">
             <div className="project-review__project-data">

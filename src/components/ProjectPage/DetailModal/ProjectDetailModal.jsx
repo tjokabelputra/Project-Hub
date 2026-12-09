@@ -1,13 +1,13 @@
 import React, { useEffect, useState } from 'react';
 import PropTypes from 'prop-types';
 import { FaXmark } from 'react-icons/fa6';
-import ProjectInformationComponent from './ProjectInformationComponent.jsx';
-import DocumentListComponent from './DocumentListComponent.jsx';
-import projectApi from '../../util/api/projectApi.js';
-import UpdateHistory from './UpdateHistory.jsx';
-import UpdateListTable from '../UpdatePage/UpdateListTable.jsx';
-import updateApi from '../../util/api/updateApi.js';
-import ProjectStagesTable from './ProjectStagesTable.jsx';
+import ProjectInformationComponent from '../ProjectInformationComponent.jsx';
+import DocumentListComponent from '../DocumentListComponent.jsx';
+import projectApi from '../../../util/api/projectApi.js';
+import UpdateHistoryTable from './UpdateHistoryTable.jsx';
+import UpdateListTable from '../../UpdatePage/UpdateListTable.jsx';
+import updateApi from '../../../util/api/updateApi.js';
+import ProjectStagesTable from '../ProjectStagesTable.jsx';
 
 function ProjectDetailModal({ project, onClose, onDownloadDocument }) {
   const [selectedProject, setSelectedProject] = useState({});
@@ -60,7 +60,7 @@ function ProjectDetailModal({ project, onClose, onDownloadDocument }) {
         </div>
         <div className="project-detail-modal__history">
           <p className="project-detail-modal__label">Histori Perubahan Tahapan Komite</p>
-          <UpdateHistory history={selectedProject.deliveryPhaseHistory}/>
+          <UpdateHistoryTable history={selectedProject.deliveryPhaseHistory}/>
         </div>
         <div className="project-detail-modal__documents">
           <p className="project-detail-modal__label">Dokumen Project</p>

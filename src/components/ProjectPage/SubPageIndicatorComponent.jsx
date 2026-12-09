@@ -1,7 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 
-function PageIndicatorComponent({ currentPage }) {
+function SubPageIndicatorComponent({ currentPage }) {
   const pages = [
     { number: 1, name: 'Jenis Project', minPage: 1 },
     { number: 2, name: 'Informasi Project', minPage: 2 },
@@ -38,8 +38,8 @@ function PageIndicatorComponent({ currentPage }) {
   );
 }
 
-PageIndicatorComponent.propTypes = {
+SubPageIndicatorComponent.propTypes = {
   currentPage: PropTypes.number.isRequired
 };
 
-export default PageIndicatorComponent;
+export default SubPageIndicatorComponent;

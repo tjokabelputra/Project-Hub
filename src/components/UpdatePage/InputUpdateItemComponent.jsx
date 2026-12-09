@@ -1,7 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
-import GeneralInputComponent from '../input/GeneralInputComponent.jsx';
-import SearchableSelectComponent from '../input/SearchableSelectComponent.jsx';
+import GeneralInputComponent from '../Input/GeneralInputComponent.jsx';
+import SearchableSelectComponent from '../Input/SearchableSelectComponent.jsx';
 import { formatDate, formatLabel } from '../../util/util.js';
 
 function InputUpdateItemComponent({ item, index, projects, onChange, onRemove, canRemove }) {

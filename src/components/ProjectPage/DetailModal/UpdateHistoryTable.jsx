@@ -1,9 +1,9 @@
 
 import React from 'react';
 import PropTypes from 'prop-types';
-import { formatDate, formatDateTime, formatLabel } from '../../util/util.js';
+import { formatDate, formatDateTime, formatLabel } from '../../../util/util.js';
 
-function UpdateHistory({ history = [] }) {
+function UpdateHistoryTable({ history = [] }) {
   return (
     <div className="update-history-layout">
       <table className="update-history-table">
@@ -52,8 +52,8 @@ function UpdateHistory({ history = [] }) {
   );
 }
 
-UpdateHistory.propTypes = {
+UpdateHistoryTable.propTypes = {
   history: PropTypes.array
 };
 
-export default UpdateHistory;
+export default UpdateHistoryTable;

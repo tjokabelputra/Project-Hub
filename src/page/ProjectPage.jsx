@@ -1,9 +1,9 @@
 import React, { useEffect, useState } from 'react';
-import ProjectListComponent from '../components/ProjectPage/sub/ProjectListComponent.jsx';
-import ProjectTypeComponent from '../components/ProjectPage/sub/ProjectTypeComponent.jsx';
-import ProjectInfoComponent from '../components/ProjectPage/sub/ProjectInfoComponent.jsx';
-import ProjectStagesComponent from '../components/ProjectPage/sub/ProjectStagesComponent.jsx';
-import ProjectReviewComponent from '../components/ProjectPage/sub/ProjectReviewComponent.jsx';
+import ProjectListComponent from '../components/ProjectPage/SubPage/ProjectListComponent.jsx';
+import ProjectTypeComponent from '../components/ProjectPage/SubPage/ProjectTypeComponent.jsx';
+import ProjectInfoComponent from '../components/ProjectPage/SubPage/ProjectInfoComponent.jsx';
+import ProjectStagesDocumentsComponent from '../components/ProjectPage/SubPage/ProjectStagesDocumentsComponent.jsx';
+import ProjectReviewComponent from '../components/ProjectPage/SubPage/ProjectReviewComponent.jsx';
 import documentApi from '../util/api/documentApi.js';
 import { useDispatch, useSelector } from 'react-redux';
 import projectApi from '../util/api/projectApi.js';
@@ -227,7 +227,7 @@ function ProjectPage() {
           isEdit={isEdit}/>
       )}
       { pageIndex === 4 && (
-        <ProjectStagesComponent
+        <ProjectStagesDocumentsComponent
           onBackPressed={onBackPressed}
           pageIndex={pageIndex}
           stagesHistory={form.stagesHistory}

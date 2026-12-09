@@ -1,6 +1,6 @@
 import React from 'react';
 import PropTypes from 'prop-types';
-import PageIndicatorComponent from '../PageIndicatorComponent.jsx';
+import SubPageIndicatorComponent from '../SubPageIndicatorComponent.jsx';
 import { LuFilePen, LuFilePlus } from 'react-icons/lu';
 import ProjectInputHeaderComponent from '../ProjectInputHeaderComponent.jsx';
 import PageFooterComponent from '../PageFooterComponent.jsx';
@@ -11,7 +11,7 @@ function ProjectTypeComponent({ pageIndex, type, onTypeChange, onBackPressed, ne
     <div className="project-input-layout__first">
       <ProjectInputHeaderComponent onBackPressed={onBackPressed} />
       <div className="project-type__main">
-        <PageIndicatorComponent currentPage={pageIndex}/>
+        <SubPageIndicatorComponent currentPage={pageIndex}/>
         <div className="project-type__options-layout">
           <div className="project-type__options">
             <p className="project-type__options-title">Pilih Jenis Project</p>

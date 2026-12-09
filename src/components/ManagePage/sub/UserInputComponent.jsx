@@ -1,8 +1,8 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import { FaArrowLeft, FaArrowRight } from 'react-icons/fa';
-import GeneralInputComponent from '../../input/GeneralInputComponent.jsx';
-import DropdownInputComponent from '../../input/DropdownInputComponent.jsx';
+import GeneralInputComponent from '../../Input/GeneralInputComponent.jsx';
+import DropdownInputComponent from '../../Input/DropdownInputComponent.jsx';
 import { isEmailValid } from '../../../util/util.js';
 
 function UserInputComponent({ onBackPressed, name, onNameChange, email, onEmailChange, role, onRoleChange, pmId, onPmIdChange, bpId, onBpIdChange, onAddUser }) {

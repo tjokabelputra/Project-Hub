@@ -1,7 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
-import GeneralInputComponent from '../../input/GeneralInputComponent.jsx';
-import DropdownInputComponent from '../../input/DropdownInputComponent.jsx';
+import GeneralInputComponent from '../../Input/GeneralInputComponent.jsx';
+import DropdownInputComponent from '../../Input/DropdownInputComponent.jsx';
 import { formatLabel } from '../../../util/util.js';
 
 function ProjectBasicInfoFormComponent({ type, projectInfo, enums }) {

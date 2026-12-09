@@ -1,7 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
-import SearchableSelectComponent from '../../input/SearchableSelectComponent.jsx';
-import GeneralInputComponent from '../../input/GeneralInputComponent.jsx';
+import SearchableSelectComponent from '../../Input/SearchableSelectComponent.jsx';
+import GeneralInputComponent from '../../Input/GeneralInputComponent.jsx';
 import WorkingUnitCheckboxGroupComponent from './WorkingUnitCheckboxGroupComponent.jsx';
 
 function ProjectAssignmentFormComponent({ projectInfo, pms, bps, units }) {
