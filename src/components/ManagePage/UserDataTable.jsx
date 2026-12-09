@@ -3,7 +3,7 @@ import PropTypes from 'prop-types';
 import { FaSyncAlt } from 'react-icons/fa';
 import PaginationComponent from '../PaginationComponent.jsx';
 import ActivationTokenModal from './ActivationTokenModal.jsx';
-import userApi from '../../util/userApi.js';
+import userApi from '../../util/api/userApi.js';
 
 function UserDataTable({ data = [] }) {
   const [currentPage, setCurrentPage] = useState(1);

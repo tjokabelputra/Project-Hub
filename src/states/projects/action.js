@@ -1,4 +1,4 @@
-import projectApi from '../../util/projectApi.js';
+import projectApi from '../../util/api/projectApi.js';
 
 const ActionType = {
   RECEIVE_PROJECTS: 'RECEIVE_PROJECTS',

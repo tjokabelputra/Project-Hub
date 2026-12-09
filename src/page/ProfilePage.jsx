@@ -6,7 +6,7 @@ import { asyncUnsetAuthUser } from '../states/authUser/action.js';
 import { FiLock } from 'react-icons/fi';
 import GeneralInputComponent from '../components/input/GeneralInputComponent.jsx';
 import useInput from '../hooks/useInput.js';
-import userApi from '../util/userApi.js';
+import userApi from '../util/api/userApi.js';
 
 function ProfilePage({ user }) {
   const [oldPassword, onOldPasswordChange, setOldPassword] = useInput('');

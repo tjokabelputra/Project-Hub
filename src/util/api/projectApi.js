@@ -1,4 +1,4 @@
-import { _fetchWithAuth } from './util.js';
+import { _fetchWithAuth } from '../util.js';
 
 const projectApi = (() => {
   const BASE_URL = 'http://localhost:3000';

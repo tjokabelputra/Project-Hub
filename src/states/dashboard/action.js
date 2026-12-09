@@ -1,4 +1,4 @@
-import dashboardApi from '../../util/dashboardApi.js';
+import dashboardApi from '../../util/api/dashboardApi.js';
 
 const ActionType = {
   RECEIVE_DASHBOARD: 'RECEIVE_DASHBOARD'

@@ -1,4 +1,4 @@
-import dashboardApi from '../../util/dashboardApi.js';
+import dashboardApi from '../../util/api/dashboardApi.js';
 
 const ActionType = {
   LATEST_INSIGHT: 'LATEST_INSIGHT'

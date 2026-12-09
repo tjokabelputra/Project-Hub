@@ -12,6 +12,8 @@ import { formatLabel } from '../../../util/util.js';
 import { asyncGetPms } from '../../../states/pms/action.js';
 import { asyncGetBps } from '../../../states/bps/action.js';
 import { asyncGetUnits } from '../../../states/unit/action.js';
+import ProjectBasicInfoFormComponent from '../InfoInput/ProjectBasicInfoFormComponent.jsx';
+import ProjectAssignmentFormComponent from '../InfoInput/ProjectAssignmentFormComponent.jsx';
 
 function ProjectInfoComponent({ pageIndex, type, onBackPressed, projectInfo, onPreviousPage, onNextPage, isEdit })
 {
@@ -21,22 +23,6 @@ function ProjectInfoComponent({ pageIndex, type, onBackPressed, projectInfo, onP
   const enums = useSelector((states) => states.enums);
   const dispatch = useDispatch();
 
-  const {
-    code, onCodeChange,
-    name, onNameChange,
-    description, onDescChange,
-    category, setCategory,
-    status, setStatus,
-    priority, setPriority,
-    pm, setPM,
-    bp, setBP,
-    requestingUnit, setUnit,
-    owner, onOwnerChange,
-    workingUnits, setWorkingUnits,
-    projectDate, onProjectDateChange,
-    targetGoLive, onTargetDateChange
-  } = projectInfo;
-
   useEffect(() => {
     dispatch(asyncGetPms());
     dispatch(asyncGetBps());
@@ -45,13 +31,25 @@ function ProjectInfoComponent({ pageIndex, type, onBackPressed, projectInfo, onP
   }, [dispatch]);
 
   const inputListFirst = [
-    description,
-    category,
-    status,
-    priority,
-    ...(type !== 'New' && !isEdit ? [code] : [])
+    projectInfo.name,
+    projectInfo.description,
+    projectInfo.category,
+    projectInfo.status,
+    projectInfo.priority,
+    ...(type !== 'New' && !isEdit
+      ? [projectInfo.code]
+      : []),
   ];
-  const inputListSecond = [pm, bp, requestingUnit, owner, projectInfo, targetGoLive];
+
+  const inputListSecond = [
+    projectInfo.pm,
+    projectInfo.bp,
+    projectInfo.requestingUnit,
+    projectInfo.owner,
+    projectInfo.workingUnits,
+    projectInfo.projectDate,
+    projectInfo.targetGoLive,
+  ];
 
   return (
     <div className="project-input-layout__first">
@@ -61,148 +59,20 @@ function ProjectInfoComponent({ pageIndex, type, onBackPressed, projectInfo, onP
         <div className="project-info__input-layout">
           <div>
             <p className="project-info__title">Informasi Project</p>
-            { pageIndex === 2 ? (
-              <div className="project-info__inputs">
-                <div>
-                  <GeneralInputComponent
-                    id="code"
-                    label="Kode Project"
-                    type="text"
-                    placeholder="PRJ-XXX"
-                    value={code}
-                    disabled={type === 'New'}
-                    onChange={onCodeChange}/>
-                </div>
-                <div>
-                  <GeneralInputComponent
-                    id="name"
-                    label="Nama Project"
-                    type="text"
-                    placeholder="Nama Project"
-                    value={name}
-                    onChange={onNameChange}/>
-                </div>
-                <div className="project-info__input-wide">
-                  <GeneralInputComponent
-                    id="desc"
-                    label="Deskripsi Project"
-                    type="text"
-                    placeholder="Deskripsi Singkat Project"
-                    value={description}
-                    onChange={onDescChange}/>
-                </div>
-                <DropdownInputComponent
-                  id="category"
-                  label="Kategori Project"
-                  placeholder="Kategori Project"
-                  value={category}
-                  onValueChange={setCategory}
-                  options={(enums?.kategori || []).map((item) => ({
-                    id: item,
-                    value: item.replaceAll('_', ' ')
-                  }))}
-                />
-                <DropdownInputComponent
-                  id="status"
-                  label="Status Project"
-                  placeholder="Status Project"
-                  value={status}
-                  onValueChange={setStatus}
-                  options={(enums?.status || []).map((item) => ({
-                    id: item,
-                    value: formatLabel(item)
-                  }))}
-                />
-                <DropdownInputComponent
-                  id="priority"
-                  label="Prioritas"
-                  placeholder="Prioritas Project"
-                  value={priority}
-                  onValueChange={setPriority}
-                  options={(enums?.prioritas || []).map((item) => ({
-                    id: item,
-                    value: formatLabel(item)
-                  }))}
-                />
-              </div>
+            {pageIndex === 2 ? (
+              <ProjectBasicInfoFormComponent
+                type={type}
+                isEdit={isEdit}
+                projectInfo={projectInfo}
+                enums={enums}
+              />
             ) : (
-              <div className="project-info__inputs">
-                <SearchableSelectComponent
-                  id="pm"
-                  label="Nama PM"
-                  placeholder="Masukan Nama PM"
-                  options={pms}
-                  optionsId="nama"
-                  optionsValue="nama"
-                  value={pm}
-                  onValueChange={setPM}/>
-                <SearchableSelectComponent
-                  id="bp"
-                  label="Nama BP"
-                  placeholder="Masukan Nama BP"
-                  options={bps}
-                  optionsId="nama"
-                  optionsValue="nama"
-                  value={bp}
-                  onValueChange={setBP}/>
-                <SearchableSelectComponent
-                  id="unit"
-                  label="Unit Pengusul"
-                  placeholder="Masukan Nama Unit"
-                  options={units}
-                  optionsId="nama"
-                  optionsValue="nama"
-                  value={requestingUnit}
-                  onValueChange={setUnit}/>
-                <GeneralInputComponent
-                  id="owner"
-                  label="Owner/PIC"
-                  type="text"
-                  placeholder="Masukan Owner/PIC"
-                  value={owner}
-                  onChange={onOwnerChange}/>
-                <div className="project-info__developer">
-                  <label className="project-info__developer-label">
-                    Unit Kerja
-                  </label>
-                  <div className="project-info__developer-options">
-                    {['ADV', 'RDL', 'WDL', 'DMA'].map((unit) => (
-                      <label key={unit} className="project-info__developer-option">
-                        <input
-                          type="checkbox"
-                          checked={workingUnits.includes(unit)}
-                          onChange={(e) => {
-                            if (e.target.checked) {
-                              setWorkingUnits([...workingUnits, unit]);
-                            } else {
-                              setWorkingUnits(
-                                workingUnits.filter((item) => item !== unit)
-                              );
-                            }
-                          }}
-                        />
-                        <span>{unit}</span>
-                      </label>
-                    ))}
-                  </div>
-
-                  <small>Pilih satu atau lebih.</small>
-                </div>
-                <GeneralInputComponent
-                  id="date"
-                  label="Tanggal Project"
-                  type="date"
-                  placeholder=""
-                  value={projectDate}
-                  onChange={onProjectDateChange} />
-                <GeneralInputComponent
-                  id="date"
-                  label="Target Go Live"
-                  type="date"
-                  placeholder=""
-                  value={targetGoLive}
-                  onChange={onTargetDateChange}/>
-              </div>
+              <ProjectAssignmentFormComponent
+                projectInfo={projectInfo}
+                pms={pms}
+                bps={bps}
+                units={units}
+              />
             )}
           </div>
         </div>
@@ -218,33 +88,35 @@ function ProjectInfoComponent({ pageIndex, type, onBackPressed, projectInfo, onP
 ProjectInfoComponent.propTypes = {
   pageIndex: PropTypes.number.isRequired,
   type: PropTypes.string.isRequired,
-  projects: PropTypes.array.isRequired,
   onBackPressed: PropTypes.func.isRequired,
   projectInfo: PropTypes.shape({
     code: PropTypes.string.isRequired,
     onCodeChange: PropTypes.func.isRequired,
-    onCodeSelected: PropTypes.func.isRequired,
     name: PropTypes.string.isRequired,
     onNameChange: PropTypes.func.isRequired,
-    desc: PropTypes.string.isRequired,
+    description: PropTypes.string.isRequired,
     onDescChange: PropTypes.func.isRequired,
     category: PropTypes.string.isRequired,
     setCategory: PropTypes.func.isRequired,
     status: PropTypes.string.isRequired,
     setStatus: PropTypes.func.isRequired,
-    PM: PropTypes.string.isRequired,
+    priority: PropTypes.string.isRequired,
+    setPriority: PropTypes.func.isRequired,
+    pm: PropTypes.string.isRequired,
     setPM: PropTypes.func.isRequired,
-    BP: PropTypes.string.isRequired,
+    bp: PropTypes.string.isRequired,
     setBP: PropTypes.func.isRequired,
-    unit: PropTypes.string.isRequired,
+    requestingUnit: PropTypes.string.isRequired,
     setUnit: PropTypes.func.isRequired,
     owner: PropTypes.string.isRequired,
     onOwnerChange: PropTypes.func.isRequired,
+    workingUnits: PropTypes.arrayOf(PropTypes.string).isRequired,
+    setWorkingUnits: PropTypes.func.isRequired,
     projectDate: PropTypes.string.isRequired,
     onProjectDateChange: PropTypes.func.isRequired,
-    targetDate: PropTypes.string.isRequired,
-    onTargetDateChange: PropTypes.func.isRequired
-  }),
+    targetGoLive: PropTypes.string.isRequired,
+    onTargetDateChange: PropTypes.func.isRequired,
+  }).isRequired,
   onPreviousPage: PropTypes.func.isRequired,
   onNextPage: PropTypes.func.isRequired,
   isEdit: PropTypes.bool.isRequired,

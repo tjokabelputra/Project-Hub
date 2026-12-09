@@ -1,4 +1,4 @@
-import userApi from '../../util/userApi.js';
+import userApi from '../../util/api/userApi.js';
 import { putAccessToken } from '../../util/util.js';
 
 const ActionType = {

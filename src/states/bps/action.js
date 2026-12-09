@@ -1,4 +1,4 @@
-import masterApi from '../../util/masterApi.js';
+import masterApi from '../../util/api/masterApi.js';
 
 const ActionType = {
   RECEIVE_BPS: 'RECEIVE_BPS',

@@ -1,5 +1,5 @@
 import React from 'react';
-import userApi from '../util/userApi.js';
+import userApi from '../util/api/userApi.js';
 import { FaFolder } from 'react-icons/fa';
 import GeneralInputComponent from '../components/input/GeneralInputComponent.jsx';
 import useInput from '../hooks/useInput.js';

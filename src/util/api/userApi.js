@@ -1,4 +1,4 @@
-import { _fetchWithAuth, putAccessToken } from './util.js';
+import { _fetchWithAuth, putAccessToken } from '../util.js';
 
 const userApi = (() => {
   const BASE_URL = 'http://localhost:3000';

@@ -1,4 +1,4 @@
-import userApi from '../../util/userApi.js';
+import userApi from '../../util/api/userApi.js';
 
 const ActionType = {
   RECEIVE_USERS: 'RECEIVE_USERS'

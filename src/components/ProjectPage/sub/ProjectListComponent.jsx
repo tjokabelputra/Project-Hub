@@ -5,7 +5,7 @@ import ProjectListTable from '../ProjectListTable.jsx';
 import { useSelector, useDispatch } from 'react-redux';
 import FilterComponent from '../../FilterComponent.jsx';
 import { asyncFilterProject, asyncGetProjects } from '../../../states/projects/action.js';
-import projectApi from '../../../util/projectApi.js';
+import projectApi from '../../../util/api/projectApi.js';
 
 function ProjectListComponent({ projects, pagination, onPageChange, nextPage, onEditProject, onDownloadDocument }) {
   const authUser = useSelector((states) => states.authUser);

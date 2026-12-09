@@ -5,7 +5,7 @@ import PageIndicatorComponent from '../PageIndicatorComponent.jsx';
 import DocumentListComponent from '../DocumentListComponent.jsx';
 import { LuCloudUpload } from 'react-icons/lu';
 import PageFooterComponent from '../PageFooterComponent.jsx';
-import documentApi from '../../../util/documentApi.js';
+import documentApi from '../../../util/api/documentApi.js';
 import StepsInputComponent from '../StepsInputComponent.jsx';
 
 const SDLC_STAGES = [

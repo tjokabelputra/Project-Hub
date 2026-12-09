@@ -3,10 +3,10 @@ import PropTypes from 'prop-types';
 import { FaXmark } from 'react-icons/fa6';
 import ProjectInformationComponent from './ProjectInformationComponent.jsx';
 import DocumentListComponent from './DocumentListComponent.jsx';
-import projectApi from '../../util/projectApi.js';
+import projectApi from '../../util/api/projectApi.js';
 import UpdateHistory from './UpdateHistory.jsx';
 import UpdateListTable from '../UpdatePage/UpdateListTable.jsx';
-import updateApi from '../../util/updateApi.js';
+import updateApi from '../../util/api/updateApi.js';
 import ProjectStagesTable from './ProjectStagesTable.jsx';
 
 function ProjectDetailModal({ project, onClose, onDownloadDocument }) {
