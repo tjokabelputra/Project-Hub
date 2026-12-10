@@ -1,6 +1,6 @@
 import React from 'react';
 import PropTypes from 'prop-types';
-import { formatLabel } from '../../util/util.js';
+import { formatLabel } from '../../../util/util.js';
 
 function PriorityProjectCard({ priorities = [] }) {
   return (

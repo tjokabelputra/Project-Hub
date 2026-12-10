@@ -1,6 +1,6 @@
 import React from 'react';
 import PropTypes from 'prop-types';
-import { formatDateTime, formatLabel } from '../../util/util.js';
+import { formatDateTime, formatLabel } from '../../../util/util.js';
 
 function StaleProjectTableComponent({ staleProjects = [] }) {
   return (

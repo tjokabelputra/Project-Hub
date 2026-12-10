@@ -1,7 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
-import { formatDateTime, formatLabel } from '../../util/util.js';
-import PaginationComponent from '../PaginationComponent.jsx';
+import { formatDateTime, formatLabel } from '../../../util/util.js';
+import PaginationComponent from '../../PaginationComponent.jsx';
 
 function ProjectSearchTableComponent({ projects, pagination, onPageChange }) {
   const currentPage = pagination?.page || 1;

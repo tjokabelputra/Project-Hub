@@ -1,9 +1,9 @@
 import React from 'react';
 import PropTypes from 'prop-types';
-import GeneralInputComponent from '../Input/GeneralInputComponent.jsx';
-import { formatLabel } from '../../util/util.js';
-import DropdownInputComponent from '../Input/DropdownInputComponent.jsx';
-import SearchableSelectComponent from '../Input/SearchableSelectComponent.jsx';
+import GeneralInputComponent from '../../Input/GeneralInputComponent.jsx';
+import { formatLabel } from '../../../util/util.js';
+import DropdownInputComponent from '../../Input/DropdownInputComponent.jsx';
+import SearchableSelectComponent from '../../Input/SearchableSelectComponent.jsx';
 
 function ProjectSearchInputComponent({ filterInfo, enums, pms, bps, units }) {
   return (

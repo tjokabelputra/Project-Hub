@@ -1,7 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 
-function ProjectCard({ status, title, content }) {
+function StatusCard({ status, title, content }) {
   return (
     <div className="project-card">
       <div className="project-card__header">
@@ -13,10 +13,10 @@ function ProjectCard({ status, title, content }) {
   );
 }
 
-ProjectCard.propTypes = {
+StatusCard.propTypes = {
   status: PropTypes.string.isRequired,
   title: PropTypes.string.isRequired,
   content: PropTypes.number.isRequired,
 };
 
-export default ProjectCard;
+export default StatusCard;

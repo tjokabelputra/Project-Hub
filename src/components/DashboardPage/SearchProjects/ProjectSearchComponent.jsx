@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import PropTypes from 'prop-types';
 import ProjectSearchInputComponent from './ProjectSearchInputComponent.jsx';
-import useInput from '../../hooks/useInput.js';
+import useInput from '../../../hooks/useInput.js';
 import ProjectSearchTableComponent from './ProjectSearchTableComponent.jsx';
 import { useDispatch } from 'react-redux';
-import { asyncFilterProject } from '../../states/projects/action.js';
+import { asyncFilterProject } from '../../../states/projects/action.js';
 
 function ProjectSearchComponent({ projects, pagination, enums, pms, bps, units }) {
   const [name, onNameChange, setName] = useInput('');
